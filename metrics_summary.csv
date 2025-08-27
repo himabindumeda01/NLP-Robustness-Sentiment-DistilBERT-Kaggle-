@@ -1,0 +1,4 @@
+scenario,accuracy,f1
+clean,1.0,1.0
+attacked,1.0,1.0
+defended,1.0,1.0

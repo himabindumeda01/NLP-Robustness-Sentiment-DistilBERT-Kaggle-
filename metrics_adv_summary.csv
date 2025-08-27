@@ -1,0 +1,4 @@
+scenario,accuracy,f1
+adv_clean,1.0,1.0
+adv_attacked,1.0,1.0
+adv_defended,1.0,1.0

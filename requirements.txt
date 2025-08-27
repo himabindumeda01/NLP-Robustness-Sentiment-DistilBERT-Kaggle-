@@ -1,0 +1,10 @@
+torch
+transformers>=4.41.0
+datasets
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm
+nltk
+evaluate
